@@ -1,0 +1,20 @@
+{
+  "footer": {
+    "brand": "BADILNE",
+    "phone": "Phone",
+    "email": "Email",
+    "usefulLinks": "Useful Links",
+    "copyright": "Copyright",
+    "owner": "BADILNE",
+    "rights": "All Rights Reserved"
+  },
+  "nav": {
+    "brand": "BADILNE",
+    "home": "Home",
+    "about": "About us",
+    "services": "Services",
+    "team": "Team",
+    "swap": "Swap",
+    "contact": " Contact"
+  }
+}

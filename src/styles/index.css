@@ -1,0 +1,32 @@
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  color: #f1f1f1;
+}
+
+body.dark-mode .navbar,
+body.dark-mode .footer {
+  background-color: #181818;
+  color: #f1f1f1;
+}
+
+body.dark-mode a {
+  color: #90caf9;
+}
+
+body.dark-mode .btn-primary {
+  background-color: #1976d2;
+  border-color: #1976d2;
+}
+
+body.dark-mode .btn-outline-primary {
+  color: #90caf9;
+  border-color: #90caf9;
+}
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}

@@ -1,0 +1,32 @@
+.footer {
+  background-color: #1c1c1c;
+}
+
+.footer a {
+  transition: color 0.3s ease;
+}
+
+.footer i:hover {
+  background-color: #dc3545;
+}
+.info:hover {
+  color: #a30000 !important;
+}
+
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #1c1c1c;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: #dc3545;
+  color: #fff;
+}

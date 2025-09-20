@@ -1,0 +1,44 @@
+.home {
+  min-height: 80vh;
+  background-color: rgb(248 249 250);
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+}
+
+.hero-text p {
+  max-width: 600px;
+}
+
+.hero-image img {
+  max-width: 500px;
+}
+.swap-image img {
+  max-width: 100%; /* أو أي حجم يناسبك */
+  height: auto;
+}
+body.dark-mode {
+  background-color: #0f1a2c; /* كحلي غامق */
+  color: #e0e0e0;
+}
+
+body.dark-mode .home,
+body.dark-mode .badline-section,
+body.dark-mode .swap-intro {
+  background-color: #212529;
+}
+
+body.dark-mode .text-body {
+  color: #cfd8dc;
+}
+
+body.dark-mode .btn-danger {
+  background-color: #ff6f61;
+  border-color: #ff6f61;
+}
+
+body.dark-mode .btn-outline-danger {
+  color: #ff6f61;
+  border-color: #ff6f61;
+}
